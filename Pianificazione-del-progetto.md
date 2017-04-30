@@ -1,6 +1,6 @@
 * [WBS](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/Wbs.png)
 * [RETICOLO PERT](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/PERT.png)
 * [ANALISI ESIGENZE](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/wiki/Analisi-esigenze)
-* [PID (not working)](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame)
+* [PID (not working)](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/wiki/Pianificazione-del-progetto)
 * [ARCHITETTURA](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/wiki/Architettura-di-alto-livello)
 * [RISORSE](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/ER.png)
