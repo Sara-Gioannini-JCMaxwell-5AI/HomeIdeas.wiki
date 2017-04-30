@@ -7,4 +7,4 @@ Il sito è in sostanza una sorta di "forum interattivo" dove gli utenti si scamb
 Il tutto creato usando un template predefinito per l'aspetto del sito, Sublime Text per la modifica e creazione di ogni pagina, XAMPP per testing e MySQL.
 
 L'intero sito fa un forte uso della tecnologia MySQL e Database, ovviamente perchè avendo una notevole quantità di dati da immagazzinare ho trovato molto comodo il suo utilizzo. Questa sottostante è una rappresentazione grafica del modello E/R del database che appoggia il mio sito.
-![](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/PERT.png)
+![](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/ER.png)
