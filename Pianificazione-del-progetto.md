@@ -1,1 +1,6 @@
-File da inserire
+* [WBS](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS.png)
+* [RETICOLO PERT](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/PERT.png)
+* [ANALISI ESIGENZE](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS.png)
+* [PID](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS.png)
+* [ARCHITETTURA](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS.png)
+* [RISORSE](https://github.com/Sara-Gioannini-JCMaxwell-5AI/ProgettoEsame/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/ER.png)
