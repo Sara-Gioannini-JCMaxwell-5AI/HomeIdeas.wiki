@@ -11,17 +11,17 @@ Il progetto è gestito da una sola persona che copre tutti i ruoli.
 # Stakeholder
 Lo stakeholder che è interessato al raggiungemento del successo del progetto è il programmatore e ideatore del progetto stesso.
 
-#Procedure e metodi
+# Procedure e metodi
 
-#Valutazione economica
+# Valutazione economica
 Per la produzione del progetto i costi considerati sono solamente i costi delle risorse umane, ovvero le ore di lavoro che si aggirano intorno alle 90h.
 
-#Analisi del rischio
+# Analisi del rischio
 Gli unici rischi che si possono riscontrare sono i problemi nel codice.
 
-#Il controllo
+# Il controllo
 Il controllo dell'avanzamento del lavoro avviene in modo costante attraverso i Milestone.
 
-#Conclusione
+# Conclusione
 Il documento appena analizzato mira a chiarire le idee di base del progetto.
 
