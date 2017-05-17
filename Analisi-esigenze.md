@@ -7,4 +7,4 @@
 # Specifiche interne #
 
 * uso di Sublime Text per lo sviluppo
-* uso di DB per il log in e log out degli utenti e per il salvataggio dei post e delle immagini aggiunte
+* uso di DB per il log in e log out degli utenti e per il salvataggio di: post, immagini, commenti, consigli e tags.
