@@ -17,11 +17,15 @@ In tale modello lo sviluppo è strutturato in fasi sequenziali, gli output di og
 # Valutazione economica
 Per la produzione del progetto i costi considerati sono solamente i costi delle risorse umane, ovvero le ore di lavoro che si aggirano intorno alle 876h.
 
+# Valutazione tempistica
+Il progetto inizia il 4 Gennaio 2017 e deve concludersi entro il 20 Giugno 2017. La fase che occuperà il tempo maggiore sarà la fase della scrittura del codice che dovrà durare circa 60 giorni totali.
+
 # Analisi del rischio
-I rischi che si possono riscontrare sono i problemi nel codice e possono portare un ritardo nella creazione del progetto.
+I rischi che si possono riscontrare sono i problemi nel codice dovuti a errori nella scrittura o imperfezioni.
+Questi possono portare un ritardo nella creazione del progetto che subirà modifiche tempistiche. 
 
 # Il controllo
-Il controllo dell'avanzamento del lavoro avviene in modo costante attraverso i Milestone.
+Il controllo dell'avanzamento del lavoro avviene in modo costante attraverso i Milestone situati nella fase iniziale di pianificazione, nella realizzazione e nella fase finale di manutenzione.
 
 # Conclusione
 Il documento appena analizzato mira a chiarire le idee di base del progetto.
