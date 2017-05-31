@@ -2,8 +2,7 @@
 Questo documento viene utilizzato per riassumere le informazioni riguardanti gli obiettivi del progetto (sito web). 
 
 # Obiettivi
-Il sito viene creato utilizzando Sublime Text per il codice e Xampp per la connessione ai database.
-Lo scopo di questo progetto è quello di dare la possiblità, agli utenti registrati, di condividere idee sull'arredamento della casa creando dei post con immagine e descrizione a cui gli utenti possono dare la loro opinione.
+Questo sito è stato ideato come progetto per l'esame di stato.
 
 # Risorse e vincoli
 Il progetto è gestito da una sola persona che copre tutti i ruoli.
