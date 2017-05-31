@@ -13,10 +13,10 @@ Lo stakeholder che è interessato al raggiungemento del successo del progetto è
 # Procedure e metodi
 
 # Valutazione economica
-Per la produzione del progetto i costi considerati sono solamente i costi delle risorse umane, ovvero le ore di lavoro che si aggirano intorno alle 90h.
+Per la produzione del progetto i costi considerati sono solamente i costi delle risorse umane, ovvero le ore di lavoro che si aggirano intorno alle 876h.
 
 # Analisi del rischio
-Gli unici rischi che si possono riscontrare sono i problemi nel codice.
+I rischi che si possono riscontrare sono i problemi nel codice e possono portare un ritardo nella creazione del progetto.
 
 # Il controllo
 Il controllo dell'avanzamento del lavoro avviene in modo costante attraverso i Milestone.
