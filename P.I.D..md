@@ -24,7 +24,7 @@ Il progetto inizia il 4 Gennaio 2017 e deve concludersi entro il 20 Giugno 2017.
 I rischi che si possono riscontrare sono i problemi nel codice dovuti a errori nella scrittura o imperfezioni.
 Questi possono portare un ritardo nella creazione del progetto che subirà modifiche tempistiche. 
 
-# Il controllo
+# Il controllo e Milestone
 Il controllo dell'avanzamento del lavoro avviene in modo costante attraverso i Milestone previsti nella fase iniziale di pianificazione, nella realizzazione e nella fase finale di manutenzione.
 
 # Conclusione
