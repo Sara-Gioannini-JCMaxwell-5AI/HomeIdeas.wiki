@@ -5,10 +5,10 @@ Questo documento viene utilizzato per riassumere le informazioni riguardanti gli
 Questo sito è stato ideato come progetto per l'esame di stato.
 
 # Risorse e vincoli
-Il progetto è gestito da una sola persona che copre tutti i ruoli.
+Il progetto è gestito da una sola persona che copre tutti i ruoli ovvero il Project Manager, l'Analista e Team Manager.
 
 # Stakeholder
-Lo stakeholder che è interessato al raggiungemento del successo del progetto è il programmatore e ideatore del progetto stesso.
+Gli stakeholder che sono interessati al raggiungimento del successo del progetto sono il programmatore/ideatore del progetto stesso e gli utenti che faranno uso del servizio.
 
 # Procedure e metodi
 E' stato scelto come metodo di progetto e sviluppo del sistema, il modello definito "A Cascata".
