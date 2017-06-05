@@ -25,7 +25,7 @@ I rischi che si possono riscontrare sono i problemi nel codice dovuti a errori n
 Questi possono portare un ritardo nella creazione del progetto che subirà modifiche tempistiche. 
 
 # Il controllo
-Il controllo dell'avanzamento del lavoro avviene in modo costante attraverso i Milestone situati nella fase iniziale di pianificazione, nella realizzazione e nella fase finale di manutenzione.
+Il controllo dell'avanzamento del lavoro avviene in modo costante attraverso i Milestone previsti nella fase iniziale di pianificazione, nella realizzazione e nella fase finale di manutenzione.
 
 # Conclusione
 Il documento appena analizzato mira a chiarire le idee di base del progetto.
